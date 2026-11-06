@@ -1,0 +1,1 @@
+Published from [samykabu/sanduq](https://github.com/samykabu/sanduq/blob/835522e7056de10857048bd1e55107fb9377f7e0/docs/README.md) at `835522e`. The pages live in the repository's `docs/` folder; edit them there. MIT licensed.
